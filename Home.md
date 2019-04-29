@@ -20,4 +20,4 @@ In C++ it is possible to input and output files through binary stream, which mak
 
 ### Anything more to note?
 - Issues:
-   * Excessive Flashing
+   * [Excessive Flashing](https://github.com/RoyARG02/15puzzle/wiki/Excessive-Flashing)
