@@ -4,7 +4,7 @@
 - `file9` is a sample statistics file for the **C++** version of the program `oneFIVE++.exe`<br>
 
 Both of these files are binary files; thus cannot be modified easily using a text editor.<br>
-_Stats file of one version may not work with the other version, so use carefully._
+_Stats file of one version may work with the other version after renaming aprropriately._
 
 ### Why are executables provided?
 The source code depends on `windows.h` for successful compilation. If you want to compile the source code yourself, ensure your compiler has this file bundled.
@@ -22,5 +22,4 @@ The statistics file records
 For fun, _maybe_?
 
 ### Anything more to note?
-- Issues:
-   * [Excessive Flashing](https://github.com/RoyARG02/15puzzle/wiki/Excessive-Flashing)
+_Using mouse in this game is illegal._
